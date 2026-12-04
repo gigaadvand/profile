@@ -37,6 +37,7 @@ nav ul li {
     font-size: 12px;
     margin-left: 15px;
     cursor: pointer;
+    color: whitesmoke;
 }
 nav ul li:hover {
     font-weight: bold;
