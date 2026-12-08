@@ -37,7 +37,6 @@ nav ul li {
     font-size: 12px;
     margin-left: 15px;
     cursor: pointer;
-    color: whitesmoke;
 }
 nav ul li:hover {
     font-weight: bold;
@@ -182,6 +181,7 @@ header button {
 #container {
     display: flex;
     justify-content: space-around;
+    flex-wrap: wrap;
 }
 .edu1 {
     width: 35%;
@@ -211,6 +211,40 @@ header button {
 }
 #edu ul {
     line-height: 25px;
+}
+#sertif {
+    margin-top: 10%;
+}
+#sertif h3 {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: linear-gradient(var(--biru), var(--birutua));
+    width: fit-content;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: whitesmoke;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+.sertifsub {
+    width: 30%;
+    border: 2px solid var(--birutua);
+    background-color: var(--birutua);
+    animation: muncul 2s;
+    margin-top: 20px;
+    animation-timeline: view();
+    animation-range: entry 0% cover 45%;
+}
+.sertifsub img {
+    width: 100%;
+}
+.sertifsub p, .sertifsub h4 {
+    padding: 5px;
+    color: whitesmoke;
+    text-align: center;
+    line-height: 15px;
 }
 #skill {
     margin-left: 2%;
@@ -524,6 +558,12 @@ footer {
     }
     .edu1 h4 {
         margin-bottom: 10px;
+    }
+    .sertifsub {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 90%;
     }
     .internsub {
         width: 80%;
